@@ -1,0 +1,83 @@
+Runner Crash.webp
+	size: 2064, 2064
+	filter: Linear, Linear
+belt
+	bounds: 1797, 858, 262, 165
+belt2
+	bounds: 208, 25, 48, 138
+	rotate: 90
+beltfeather1
+	bounds: 1361, 376, 380, 183
+beltfeather2
+	bounds: 1752, 500, 254, 125
+beltfeather3
+	bounds: 432, 749, 85, 102
+beltfeather4
+	bounds: 1679, 53, 123, 321
+body
+	bounds: 527, 370, 460, 481
+bridge-log-1
+	bounds: 432, 853, 676, 176
+broken-bridge
+	bounds: 2, 1644, 640, 418
+earing
+	bounds: 1743, 411, 87, 228
+	rotate: 90
+eye
+	bounds: 1723, 1336, 73, 56
+feather1
+	bounds: 989, 118, 341, 358
+	rotate: 90
+feather2
+	bounds: 618, 1031, 558, 395
+feather4
+	bounds: 2, 2, 711, 204
+	rotate: 90
+feather5
+	bounds: 1308, 1725, 712, 117
+feather6
+	bounds: 1308, 1844, 740, 218
+feather7
+	bounds: 1110, 889, 685, 127
+feather8
+	bounds: 644, 1729, 662, 333
+feathers_main
+	bounds: 2, 1251, 614, 391
+hair
+	bounds: 208, 75, 638, 317
+	rotate: 90
+hat
+	bounds: 1178, 1018, 543, 374
+head
+	bounds: 1723, 1025, 302, 321
+	rotate: 90
+l_leg
+	bounds: 2, 715, 428, 534
+l_thigh
+	bounds: 1242, 1394, 583, 329
+left_arm
+	bounds: 1349, 113, 261, 328
+	rotate: 90
+left_forarm
+	bounds: 1361, 561, 389, 326
+neck
+	bounds: 1804, 191, 199, 218
+necklace
+	bounds: 1752, 627, 229, 304
+	rotate: 90
+necklace_2
+	bounds: 432, 1104, 65, 145
+pupil
+	bounds: 1178, 1394, 32, 44
+	rotate: 90
+r_leg
+	bounds: 644, 1428, 596, 299
+r_thigh
+	bounds: 527, 41, 327, 446
+	rotate: 90
+right_arm
+	bounds: 1827, 1329, 394, 195
+	rotate: 90
+right_forarm
+	bounds: 989, 461, 390, 370
+	rotate: 90

@@ -1,0 +1,45 @@
+{"frames": {
+
+"loop2toLoop3":
+{
+	"frame": {"x":2413,"y":1,"w":1413,"h":1024},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1413,"h":1024},
+	"sourceSize": {"w":1413,"h":1024}
+},
+"loop3-back":
+{
+	"frame": {"x":1,"y":1,"w":2410,"h":1024},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":2410,"h":1024},
+	"sourceSize": {"w":2410,"h":1024}
+},
+"loop4-back":
+{
+	"frame": {"x":1,"y":1027,"w":2410,"h":1024},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":2410,"h":1024},
+	"sourceSize": {"w":2410,"h":1024}
+},
+"loop4toLoop1":
+{
+	"frame": {"x":2413,"y":1027,"w":1413,"h":1024},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1413,"h":1024},
+	"sourceSize": {"w":1413,"h":1024}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "bgs-1.webp",
+	"format": "RGBA8888",
+	"size": {"w":3827,"h":2052},
+	"scale": "1",
+	"related_multi_packs": [ "bgs-0.json", "bgs-2.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:107c29eb51da2546995b01bc0efcde80:94248973ecc57d6462116eb887ed1bfe:f52dbf90b666fb15d7205d8ed233be05$"
+}
+}

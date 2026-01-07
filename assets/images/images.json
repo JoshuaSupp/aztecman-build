@@ -1,0 +1,100 @@
+{"frames": {
+
+"button_yes":
+{
+	"frame": {"x":160,"y":263,"w":197,"h":77},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":197,"h":77},
+	"sourceSize": {"w":197,"h":77}
+},
+"cell_paint":
+{
+	"frame": {"x":160,"y":169,"w":93,"h":92},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":93,"h":92},
+	"sourceSize": {"w":93,"h":92}
+},
+"coin":
+{
+	"frame": {"x":160,"y":566,"w":58,"h":54},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":3,"w":58,"h":54},
+	"sourceSize": {"w":60,"h":60}
+},
+"counter_bg":
+{
+	"frame": {"x":1,"y":63,"w":588,"h":157},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":588,"h":157},
+	"sourceSize": {"w":588,"h":157}
+},
+"Frame0":
+{
+	"frame": {"x":204,"y":1,"w":68,"h":50},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":50},
+	"sourceSize": {"w":68,"h":50}
+},
+"Frame1":
+{
+	"frame": {"x":160,"y":462,"w":68,"h":50},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":50},
+	"sourceSize": {"w":68,"h":50}
+},
+"Frame2":
+{
+	"frame": {"x":160,"y":514,"w":68,"h":50},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":50},
+	"sourceSize": {"w":68,"h":50}
+},
+"star":
+{
+	"frame": {"x":160,"y":71,"w":96,"h":95},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":96,"h":95},
+	"sourceSize": {"w":102,"h":100}
+},
+"timer_icon":
+{
+	"frame": {"x":216,"y":566,"w":30,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":30,"h":30},
+	"sourceSize": {"w":32,"h":32}
+},
+"top_title":
+{
+	"frame": {"x":1,"y":1,"w":201,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":201,"h":60},
+	"sourceSize": {"w":201,"h":60}
+},
+"wallet_icon":
+{
+	"frame": {"x":160,"y":626,"w":29,"h":26},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":29,"h":26},
+	"sourceSize": {"w":33,"h":32}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "images.webp",
+	"format": "RGBA8888",
+	"size": {"w":256,"h":653},
+	"scale": "2",
+	"smartupdate": "$TexturePacker:SmartUpdate:25463fdae3f352fbceef9d5fe85e0603:838d59b9a04b080bb78ab0e2f807a482:9ccb82bee314aed59fcbdd2eca69dc9f$"
+}
+}
